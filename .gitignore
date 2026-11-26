@@ -1,0 +1,34 @@
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temporary output
+*.log
+*.tmp
+*.bak
+*.old
+cache/
+tmp/
+temp/
+
+# Build output
+build/
+dist/
+out/
+
+# Local game data — never commit proprietary game files
+gamedata/
+game-data/
+*.apk
+*.apks
+*.xapk
+*.apkm
+*.obb
+*.so
