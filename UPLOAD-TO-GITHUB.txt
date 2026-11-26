@@ -1,14 +1,11 @@
-SOUL KNIGHT R36S REPOSITORY STARTER
+UPLOAD INSTRUCTIONS
 
-UPLOAD ALL CONTENTS OF THIS FOLDER TO THE ROOT OF YOUR GITHUB REPOSITORY.
+1. Extract this ZIP.
+2. Open your GitHub repository.
+3. Choose Add file > Upload files.
+4. Upload the contents of this folder to the repository root, preserving folders.
+5. Commit the changes.
 
-IMPORTANT:
-- Upload the contents inside this folder, not the outer folder itself.
-- Keep the folder structure.
-- Make sure hidden items such as .github and .gitignore are included.
-- On GitHub, use Add file > Upload files.
-- Do not upload APK/XAPK/APKM/OBB files, extracted game assets, or proprietary game libraries.
-- This starter contains documentation, templates, and empty placeholders. It is not a compiled or working port.
-- Add your real launcher, scripts, and permitted NXExtract integration files separately after checking their source and redistribution permissions.
+The README.md is the repository homepage description. AUTHORS.md and LICENSE-INFO.md document project authorship and third-party license boundaries.
 
-After uploading, open README.md on the repository homepage and confirm that it displays correctly.
+This starter is documentation and repository organization, not the actual compiled or complete working port. Add only real source files you own or are permitted to redistribute. Never upload proprietary Soul Knight game files.

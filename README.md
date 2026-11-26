@@ -199,29 +199,17 @@ The repository is intended to hold the port's own development files and document
 
 Only add source code and tools that you have permission to redistribute. Do not add proprietary game files.
 
-## Credits
+## Authors, ownership, and attribution
 
-- **DLANOSER** — credited for the earlier port work referenced in the v1.4 project announcement.
-- **JASH** — repository maintainer, project documentation, and community coordination.
-- **Community testers** — thanks to everyone who tests builds and submits logs and compatibility reports.
+**This Soul Knight R36S port is a joint project by JASH and DLANOSER.**
 
-If you contribute code from another project, preserve its original license and attribution.
+- **JASH** — co-developer and project maintainer.
+- **DLANOSER** — co-developer and project collaborator.
 
-## Legal notice
+Please do not falsely claim the original work created by JASH and DLANOSER as your own. Keep this authorship notice when sharing or redistributing project files.
 
-Soul Knight and its game assets are the property of their respective rights holders. This repository is an independent community project and is not affiliated with or endorsed by the game's publisher or developer.
+This notice applies only to original work created by the project team. Third-party code, libraries, tools, and assets remain the property of their respective authors and are governed by their original licenses. Preserve all required third-party copyright notices and license terms.
 
-This repository does not distribute the game's APK, XAPK, APKM, OBB, proprietary libraries, or extracted game assets. Users must provide their own legally obtained game files.
+Soul Knight and its proprietary game content are not owned by JASH or DLANOSER. This repository is an independent community project and does not include the game's APK or proprietary assets.
 
-## Community
-
-- **Retro Horizon Discord:** https://discord.gg/sFnVPsZaAM
-- **Issues and testing:** use the GitHub Issues tab.
-
----
-
-<div align="center">
-
-**Soul Knight R36S Port · Experimental community project**
-
-</div>
+ChatGPT assisted with drafting repository documentation only. It is not an author, owner, maintainer, or licensor of this port.
